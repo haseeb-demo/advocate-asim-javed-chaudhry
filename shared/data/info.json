@@ -1,0 +1,248 @@
+{
+  "longitude": 74.4102922,
+  "input_id": "a87dc54c-29ff-4b00-b1a8-0e8ddef8f331",
+  "link": "https://www.google.com/maps/place/Advocate+Asim+Javed+Chaudhry/data=!4m7!3m6!1s0x8461099fb029a517:0xff0d89ad1cb3cda2!8m2!3d31.5369575!4d74.4102922!16s%2Fg%2F11wmvbrx2n!19sChIJF6UpsJ8JYYQRos2zHK2JDf8?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "18378497030972755362",
+  "title": "Advocate Asim Javed Chaudhry",
+  "categories": [
+    "Legal services"
+  ],
+  "category": "Legal services",
+  "address": "239 St 7, Sector E Block E Askari X, Lahore, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "12–6 AM",
+      "9 AM–12 AM"
+    ],
+    "Monday": [
+      "9 AM–12 AM"
+    ],
+    "Saturday": [
+      "12–6 AM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "12–6 AM",
+      "9 AM–12 AM"
+    ],
+    "Tuesday": [
+      "12–6 AM",
+      "9 AM–6 PM"
+    ],
+    "Wednesday": [
+      "9 AM–12 AM"
+    ]
+  },
+  "popular_times": {
+    "Friday": {
+      "0": 15,
+      "1": 31,
+      "10": 52,
+      "11": 63,
+      "12": 68,
+      "13": 57,
+      "14": 57,
+      "15": 47,
+      "16": 63,
+      "17": 57,
+      "18": 78,
+      "19": 52,
+      "2": 47,
+      "20": 42,
+      "21": 42,
+      "22": 21,
+      "23": 21,
+      "3": 52,
+      "4": 42,
+      "5": 52,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 42
+    },
+    "Monday": {
+      "0": 47,
+      "1": 52,
+      "10": 73,
+      "11": 57,
+      "12": 52,
+      "13": 57,
+      "14": 52,
+      "15": 42,
+      "16": 31,
+      "17": 36,
+      "18": 47,
+      "19": 47,
+      "2": 47,
+      "20": 42,
+      "21": 31,
+      "22": 31,
+      "23": 47,
+      "3": 47,
+      "4": 31,
+      "5": 36,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 47
+    },
+    "Saturday": {},
+    "Sunday": {},
+    "Thursday": {
+      "0": 47,
+      "1": 42,
+      "10": 73,
+      "11": 63,
+      "12": 42,
+      "13": 31,
+      "14": 52,
+      "15": 73,
+      "16": 84,
+      "17": 68,
+      "18": 42,
+      "19": 42,
+      "2": 42,
+      "20": 42,
+      "21": 52,
+      "22": 52,
+      "23": 52,
+      "3": 47,
+      "4": 42,
+      "5": 52,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 52
+    },
+    "Tuesday": {
+      "10": 73,
+      "11": 57,
+      "12": 63,
+      "13": 73,
+      "14": 63,
+      "15": 42,
+      "16": 26,
+      "17": 15,
+      "18": 0,
+      "19": 0,
+      "20": 0,
+      "21": 0,
+      "22": 0,
+      "23": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 52
+    },
+    "Wednesday": {
+      "0": 68,
+      "1": 47,
+      "10": 21,
+      "11": 36,
+      "12": 47,
+      "13": 52,
+      "14": 42,
+      "15": 52,
+      "16": 42,
+      "17": 52,
+      "18": 47,
+      "19": 42,
+      "2": 47,
+      "20": 52,
+      "21": 73,
+      "22": 100,
+      "23": 78,
+      "3": 47,
+      "4": 42,
+      "5": 31,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 26
+    }
+  },
+  "web_site": "",
+  "phone": "+92 300 5467127",
+  "plus_code": "GCP6+Q4 Lahore, Pakistan",
+  "review_count": 1,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "latitude": 31.5369575,
+  "longtitude": 74.4102922,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdb3X10zRYsvMTiJrh7Ef9Up2hQFaVqvdD3vOMPegHoa9CP_w8aasoLo19f7764HV5vJqcCAuZNOveTxWJUGQuVtdwXouR30JX0_IJNFNEbX0izND6EfHExG3rjFtQGOP1E5a6xYQ=w408-h408-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x8461099fb029a517:0xff0d89ad1cb3cda2",
+  "street_view_url": "",
+  "place_id": "ChIJF6UpsJ8JYYQRos2zHK2JDf8",
+  "images": [
+    {
+      "title": "All",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Rs0PucDhCUkp9s09qlYxFlG7loyIKKJm9UBOXRJWF-RIV7JDeEk-VHzi2U-ke3k2lrLfk71GtNBjvnJ49Fx_lJYr0P0ejSngjoKG6LWR8ekOzqgIWfbkvXLLlDKpb4bwoFCHYcMg=w298-h298-k-no"
+    },
+    {
+      "title": "By owner",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TITrjw1ZqKEaKUuZh2OaUGbVW-f3lHQZE1w6VJrcI9gKiCjxlml00Q-BsuVPo3UHCqHcYY597lHsDOVG8lctFqwutstdfQZH3HNOgfUyvDf5btWT_tddmq7YE-6Ax4s34oSy-C=w397-h298-k-no"
+    },
+    {
+      "title": "Videos",
+      "image": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TrJFj-wGbdw2-JsD-BBka1PHFvvptRfI0D_hVaq3A9XmS_S-nQVpjpAhl2wNAUh83U988LrqrO8KjGKv5Y2aAjHCjygCDBXa8FbJ8uK66JErCDllNlPlxNvFPfxMDCsNdWGmHi=w224-h400-k-no"
+    }
+  ],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "114484137513600085045",
+    "name": "Advocate Asim Javed Chaudhry (Owner)",
+    "link": "https://www.google.com/maps/contrib/114484137513600085045"
+  },
+  "complete_address": {
+    "borough": "Sector E Block E Askari X",
+    "street": "239 St 7",
+    "city": "Lahore",
+    "postal_code": "",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Wasif Abbasi",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLZsarZ9l2PEin-M5X_kMqLxFWbh38IBX06M8-5sYDnpysEsA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "",
+      "Images": null,
+      "When": "Edited a year ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnTURvekplZW1BRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/103479983890704918795/reviews?hl=en-US",
+      "posted_at_unix_micros": 1745331325321322,
+      "updated_at_unix_micros": 1751684958191240,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2025-04-22T14:15:25.321322Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
